@@ -1,0 +1,21 @@
+// swift-tools-version: 6.3
+
+import PackageDescription
+
+let package = Package(
+    name: "Domain",
+    platforms: [.iOS(.v26)],
+    products: [
+        .library(
+            name: "Domain",
+            targets: ["Domain"]
+        ),
+    ],
+    targets: [
+        .target(
+            name: "Domain"
+        ),
+
+    ],
+    swiftLanguageModes: [.v6]
+)

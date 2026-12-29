@@ -6,14 +6,27 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		B57FAD5830E453B9001BC108 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B57FAD5730E453B9001BC108 /* ContentView.swift */; };
+		B57FAD5F30E454E8001BC108 /* Core in Frameworks */ = {isa = PBXBuildFile; productRef = B57FAD5E30E454E8001BC108 /* Core */; };
+		B57FAD6230E454FB001BC108 /* Domain in Frameworks */ = {isa = PBXBuildFile; productRef = B57FAD6130E454FB001BC108 /* Domain */; };
+		B57FAD6530E45504001BC108 /* Data in Frameworks */ = {isa = PBXBuildFile; productRef = B57FAD6430E45504001BC108 /* Data */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		B5216B9B30E2B679000C6AA2 /* TripMate.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TripMate.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B57FAD5730E453B9001BC108 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		B5216B9D30E2B679000C6AA2 /* TripMate */ = {
+		B57FAD4630E44FAF001BC108 /* App */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = TripMate;
+			path = App;
+			sourceTree = "<group>";
+		};
+		B57FAD5B30E4546C001BC108 /* Resources */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Resources;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -23,6 +36,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				B57FAD6230E454FB001BC108 /* Domain in Frameworks */,
+				B57FAD5F30E454E8001BC108 /* Core in Frameworks */,
+				B57FAD6530E45504001BC108 /* Data in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -32,7 +48,9 @@
 		B5216B9230E2B679000C6AA2 = {
 			isa = PBXGroup;
 			children = (
-				B5216B9D30E2B679000C6AA2 /* TripMate */,
+				B57FAD5730E453B9001BC108 /* ContentView.swift */,
+				B57FAD5B30E4546C001BC108 /* Resources */,
+				B57FAD4630E44FAF001BC108 /* App */,
 				B5216B9C30E2B679000C6AA2 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -61,10 +79,14 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				B5216B9D30E2B679000C6AA2 /* TripMate */,
+				B57FAD4630E44FAF001BC108 /* App */,
+				B57FAD5B30E4546C001BC108 /* Resources */,
 			);
 			name = TripMate;
 			packageProductDependencies = (
+				B57FAD5E30E454E8001BC108 /* Core */,
+				B57FAD6130E454FB001BC108 /* Domain */,
+				B57FAD6430E45504001BC108 /* Data */,
 			);
 			productName = TripMate;
 			productReference = B5216B9B30E2B679000C6AA2 /* TripMate.app */;
@@ -94,6 +116,11 @@
 			);
 			mainGroup = B5216B9230E2B679000C6AA2;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				B57FAD5D30E454E8001BC108 /* XCLocalSwiftPackageReference "Packages/Core" */,
+				B57FAD6030E454FB001BC108 /* XCLocalSwiftPackageReference "Packages/Domain" */,
+				B57FAD6330E45504001BC108 /* XCLocalSwiftPackageReference "Packages/Data" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = B5216B9C30E2B679000C6AA2 /* Products */;
 			projectDirPath = "";
@@ -119,6 +146,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				B57FAD5830E453B9001BC108 /* ContentView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -336,6 +364,36 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		B57FAD5D30E454E8001BC108 /* XCLocalSwiftPackageReference "Packages/Core" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/Core;
+		};
+		B57FAD6030E454FB001BC108 /* XCLocalSwiftPackageReference "Packages/Domain" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/Domain;
+		};
+		B57FAD6330E45504001BC108 /* XCLocalSwiftPackageReference "Packages/Data" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/Data;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		B57FAD5E30E454E8001BC108 /* Core */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Core;
+		};
+		B57FAD6130E454FB001BC108 /* Domain */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Domain;
+		};
+		B57FAD6430E45504001BC108 /* Data */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Data;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = B5216B9330E2B679000C6AA2 /* Project object */;
 }

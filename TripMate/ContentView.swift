@@ -10,12 +10,28 @@ import SwiftUI
 struct ContentView: View {
     var body: some View {
         VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+            TabView {
+                Tab("Home", systemImage: "house") {
+                    Text("Home")
+                }
+                
+                Tab("MyTrips", systemImage: "briefcase") {
+                    Text("MyTrips")
+                }
+                
+                Tab("Explore", systemImage: "safari") {
+                    Text("Explore")
+                }
+                
+                Tab("Saved", systemImage: "bookmark") {
+                    Text("Saved")
+                }
+                
+                Tab("Profile", systemImage: "person") {
+                    Text("Profile")
+                }
+            }
         }
-        .padding()
     }
 }
 

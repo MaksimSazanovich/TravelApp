@@ -7,30 +7,37 @@
 
 import SwiftUI
 
+import Home
+import MyTrips
+import Explore
+import Saved
+import Profile
+
 struct ContentView: View {
     var body: some View {
         VStack {
             TabView {
                 Tab("Home", systemImage: "house") {
-                    Text("Home")
+                    HomeView()
                 }
                 
                 Tab("MyTrips", systemImage: "briefcase") {
-                    Text("MyTrips")
+                    MyTripsView()
                 }
                 
                 Tab("Explore", systemImage: "safari") {
-                    Text("Explore")
+                    ExploreView()
                 }
                 
                 Tab("Saved", systemImage: "bookmark") {
-                    Text("Saved")
+                    SavedView()
                 }
                 
                 Tab("Profile", systemImage: "person") {
-                    Text("Profile")
+                    ProfileView()
                 }
             }
+            // TODO: green tint color
         }
     }
 }

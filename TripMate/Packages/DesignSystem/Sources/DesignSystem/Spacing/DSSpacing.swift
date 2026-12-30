@@ -1,0 +1,24 @@
+//
+//  DSSpacing.swift
+//  DesignSystem
+//
+//  Created by Арина Петрожицкая on 30.12.2026.
+//
+import CoreGraphics
+
+public enum DSSpacing{
+    public static let space2: CGFloat = 2
+    public static let space4: CGFloat = 4
+    public static let space6: CGFloat = 6
+    public static let space8: CGFloat = 8
+    public static let space10: CGFloat = 10
+    public static let space12: CGFloat = 12
+    public static let space14: CGFloat = 14
+    public static let space16: CGFloat = 16
+    public static let space18: CGFloat = 18
+    public static let space20: CGFloat = 20
+    public static let space22: CGFloat = 22
+    public static let space24: CGFloat = 24
+    public static let space28: CGFloat = 28
+    public static let space32: CGFloat = 32
+}

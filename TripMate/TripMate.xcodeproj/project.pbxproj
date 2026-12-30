@@ -11,6 +11,16 @@
 		B57FAD5F30E454E8001BC108 /* Core in Frameworks */ = {isa = PBXBuildFile; productRef = B57FAD5E30E454E8001BC108 /* Core */; };
 		B57FAD6230E454FB001BC108 /* Domain in Frameworks */ = {isa = PBXBuildFile; productRef = B57FAD6130E454FB001BC108 /* Domain */; };
 		B57FAD6530E45504001BC108 /* Data in Frameworks */ = {isa = PBXBuildFile; productRef = B57FAD6430E45504001BC108 /* Data */; };
+		B57FAD6C30E5178C001BC108 /* HomeInterface in Frameworks */ = {isa = PBXBuildFile; productRef = B57FAD6B30E5178C001BC108 /* HomeInterface */; };
+		B57FAD6F30E518C1001BC108 /* Home in Frameworks */ = {isa = PBXBuildFile; productRef = B57FAD6E30E518C1001BC108 /* Home */; };
+		B57FAD7230E518D2001BC108 /* Explore in Frameworks */ = {isa = PBXBuildFile; productRef = B57FAD7130E518D2001BC108 /* Explore */; };
+		B57FAD7530E518E3001BC108 /* ExploreInterface in Frameworks */ = {isa = PBXBuildFile; productRef = B57FAD7430E518E3001BC108 /* ExploreInterface */; };
+		B57FAD7830E518F4001BC108 /* MyTrips in Frameworks */ = {isa = PBXBuildFile; productRef = B57FAD7730E518F4001BC108 /* MyTrips */; };
+		B57FAD7B30E51900001BC108 /* MyTripsInterface in Frameworks */ = {isa = PBXBuildFile; productRef = B57FAD7A30E51900001BC108 /* MyTripsInterface */; };
+		B57FAD7E30E51912001BC108 /* Profile in Frameworks */ = {isa = PBXBuildFile; productRef = B57FAD7D30E51912001BC108 /* Profile */; };
+		B57FAD8130E5191E001BC108 /* ProfileInterface in Frameworks */ = {isa = PBXBuildFile; productRef = B57FAD8030E5191E001BC108 /* ProfileInterface */; };
+		B57FAD8430E5192B001BC108 /* Saved in Frameworks */ = {isa = PBXBuildFile; productRef = B57FAD8330E5192B001BC108 /* Saved */; };
+		B57FAD8730E51938001BC108 /* SavedInterface in Frameworks */ = {isa = PBXBuildFile; productRef = B57FAD8630E51938001BC108 /* SavedInterface */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -36,9 +46,19 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				B57FAD8430E5192B001BC108 /* Saved in Frameworks */,
+				B57FAD7530E518E3001BC108 /* ExploreInterface in Frameworks */,
+				B57FAD7230E518D2001BC108 /* Explore in Frameworks */,
+				B57FAD8130E5191E001BC108 /* ProfileInterface in Frameworks */,
 				B57FAD6230E454FB001BC108 /* Domain in Frameworks */,
 				B57FAD5F30E454E8001BC108 /* Core in Frameworks */,
+				B57FAD8730E51938001BC108 /* SavedInterface in Frameworks */,
 				B57FAD6530E45504001BC108 /* Data in Frameworks */,
+				B57FAD6F30E518C1001BC108 /* Home in Frameworks */,
+				B57FAD7B30E51900001BC108 /* MyTripsInterface in Frameworks */,
+				B57FAD6C30E5178C001BC108 /* HomeInterface in Frameworks */,
+				B57FAD7E30E51912001BC108 /* Profile in Frameworks */,
+				B57FAD7830E518F4001BC108 /* MyTrips in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -87,6 +107,16 @@
 				B57FAD5E30E454E8001BC108 /* Core */,
 				B57FAD6130E454FB001BC108 /* Domain */,
 				B57FAD6430E45504001BC108 /* Data */,
+				B57FAD6B30E5178C001BC108 /* HomeInterface */,
+				B57FAD6E30E518C1001BC108 /* Home */,
+				B57FAD7130E518D2001BC108 /* Explore */,
+				B57FAD7430E518E3001BC108 /* ExploreInterface */,
+				B57FAD7730E518F4001BC108 /* MyTrips */,
+				B57FAD7A30E51900001BC108 /* MyTripsInterface */,
+				B57FAD7D30E51912001BC108 /* Profile */,
+				B57FAD8030E5191E001BC108 /* ProfileInterface */,
+				B57FAD8330E5192B001BC108 /* Saved */,
+				B57FAD8630E51938001BC108 /* SavedInterface */,
 			);
 			productName = TripMate;
 			productReference = B5216B9B30E2B679000C6AA2 /* TripMate.app */;
@@ -121,6 +151,16 @@
 				B57FAD5D30E454E8001BC108 /* XCLocalSwiftPackageReference "Packages/Core" */,
 				B57FAD6030E454FB001BC108 /* XCLocalSwiftPackageReference "Packages/Domain" */,
 				B57FAD6330E45504001BC108 /* XCLocalSwiftPackageReference "Packages/Data" */,
+				B57FAD6A30E5178C001BC108 /* XCLocalSwiftPackageReference "Packages/Features/Home/HomeInterface" */,
+				B57FAD6D30E518C1001BC108 /* XCLocalSwiftPackageReference "Packages/Features/Home/Home" */,
+				B57FAD7030E518D2001BC108 /* XCLocalSwiftPackageReference "Packages/Features/Explore/Explore" */,
+				B57FAD7330E518E3001BC108 /* XCLocalSwiftPackageReference "Packages/Features/Explore/ExploreInterface" */,
+				B57FAD7630E518F4001BC108 /* XCLocalSwiftPackageReference "Packages/Features/MyTrips/MyTrips" */,
+				B57FAD7930E51900001BC108 /* XCLocalSwiftPackageReference "Packages/Features/MyTrips/MyTripsInterface" */,
+				B57FAD7C30E51912001BC108 /* XCLocalSwiftPackageReference "Packages/Features/Profile/Profile" */,
+				B57FAD7F30E5191E001BC108 /* XCLocalSwiftPackageReference "Packages/Features/Profile/ProfileInterface" */,
+				B57FAD8230E5192B001BC108 /* XCLocalSwiftPackageReference "Packages/Features/Saved/Saved" */,
+				B57FAD8530E51938001BC108 /* XCLocalSwiftPackageReference "Packages/Features/Saved/SavedInterface" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = B5216B9C30E2B679000C6AA2 /* Products */;
@@ -381,6 +421,46 @@
 			isa = XCLocalSwiftPackageReference;
 			relativePath = Packages/Data;
 		};
+		B57FAD6A30E5178C001BC108 /* XCLocalSwiftPackageReference "Packages/Features/Home/HomeInterface" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/Features/Home/HomeInterface;
+		};
+		B57FAD6D30E518C1001BC108 /* XCLocalSwiftPackageReference "Packages/Features/Home/Home" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/Features/Home/Home;
+		};
+		B57FAD7030E518D2001BC108 /* XCLocalSwiftPackageReference "Packages/Features/Explore/Explore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/Features/Explore/Explore;
+		};
+		B57FAD7330E518E3001BC108 /* XCLocalSwiftPackageReference "Packages/Features/Explore/ExploreInterface" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/Features/Explore/ExploreInterface;
+		};
+		B57FAD7630E518F4001BC108 /* XCLocalSwiftPackageReference "Packages/Features/MyTrips/MyTrips" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/Features/MyTrips/MyTrips;
+		};
+		B57FAD7930E51900001BC108 /* XCLocalSwiftPackageReference "Packages/Features/MyTrips/MyTripsInterface" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/Features/MyTrips/MyTripsInterface;
+		};
+		B57FAD7C30E51912001BC108 /* XCLocalSwiftPackageReference "Packages/Features/Profile/Profile" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/Features/Profile/Profile;
+		};
+		B57FAD7F30E5191E001BC108 /* XCLocalSwiftPackageReference "Packages/Features/Profile/ProfileInterface" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/Features/Profile/ProfileInterface;
+		};
+		B57FAD8230E5192B001BC108 /* XCLocalSwiftPackageReference "Packages/Features/Saved/Saved" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/Features/Saved/Saved;
+		};
+		B57FAD8530E51938001BC108 /* XCLocalSwiftPackageReference "Packages/Features/Saved/SavedInterface" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/Features/Saved/SavedInterface;
+		};
 /* End XCLocalSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
@@ -395,6 +475,46 @@
 		B57FAD6430E45504001BC108 /* Data */ = {
 			isa = XCSwiftPackageProductDependency;
 			productName = Data;
+		};
+		B57FAD6B30E5178C001BC108 /* HomeInterface */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = HomeInterface;
+		};
+		B57FAD6E30E518C1001BC108 /* Home */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Home;
+		};
+		B57FAD7130E518D2001BC108 /* Explore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Explore;
+		};
+		B57FAD7430E518E3001BC108 /* ExploreInterface */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ExploreInterface;
+		};
+		B57FAD7730E518F4001BC108 /* MyTrips */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = MyTrips;
+		};
+		B57FAD7A30E51900001BC108 /* MyTripsInterface */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = MyTripsInterface;
+		};
+		B57FAD7D30E51912001BC108 /* Profile */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Profile;
+		};
+		B57FAD8030E5191E001BC108 /* ProfileInterface */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ProfileInterface;
+		};
+		B57FAD8330E5192B001BC108 /* Saved */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Saved;
+		};
+		B57FAD8630E51938001BC108 /* SavedInterface */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = SavedInterface;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};

@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		87ED071E30E5AEB5007002EB /* DesignSystem in Frameworks */ = {isa = PBXBuildFile; productRef = 87ED071D30E5AEB5007002EB /* DesignSystem */; };
 		B57FAD5830E453B9001BC108 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B57FAD5730E453B9001BC108 /* ContentView.swift */; };
 		B57FAD5F30E454E8001BC108 /* Core in Frameworks */ = {isa = PBXBuildFile; productRef = B57FAD5E30E454E8001BC108 /* Core */; };
 		B57FAD6230E454FB001BC108 /* Domain in Frameworks */ = {isa = PBXBuildFile; productRef = B57FAD6130E454FB001BC108 /* Domain */; };
@@ -39,6 +40,7 @@
 				B57FAD6230E454FB001BC108 /* Domain in Frameworks */,
 				B57FAD5F30E454E8001BC108 /* Core in Frameworks */,
 				B57FAD6530E45504001BC108 /* Data in Frameworks */,
+				87ED071E30E5AEB5007002EB /* DesignSystem in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -87,6 +89,7 @@
 				B57FAD5E30E454E8001BC108 /* Core */,
 				B57FAD6130E454FB001BC108 /* Domain */,
 				B57FAD6430E45504001BC108 /* Data */,
+				87ED071D30E5AEB5007002EB /* DesignSystem */,
 			);
 			productName = TripMate;
 			productReference = B5216B9B30E2B679000C6AA2 /* TripMate.app */;
@@ -121,6 +124,7 @@
 				B57FAD5D30E454E8001BC108 /* XCLocalSwiftPackageReference "Packages/Core" */,
 				B57FAD6030E454FB001BC108 /* XCLocalSwiftPackageReference "Packages/Domain" */,
 				B57FAD6330E45504001BC108 /* XCLocalSwiftPackageReference "Packages/Data" */,
+				87ED071C30E5AEB5007002EB /* XCLocalSwiftPackageReference "Packages/DesignSystem" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = B5216B9C30E2B679000C6AA2 /* Products */;
@@ -369,6 +373,10 @@
 /* End XCConfigurationList section */
 
 /* Begin XCLocalSwiftPackageReference section */
+		87ED071C30E5AEB5007002EB /* XCLocalSwiftPackageReference "Packages/DesignSystem" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/DesignSystem;
+		};
 		B57FAD5D30E454E8001BC108 /* XCLocalSwiftPackageReference "Packages/Core" */ = {
 			isa = XCLocalSwiftPackageReference;
 			relativePath = Packages/Core;
@@ -384,6 +392,10 @@
 /* End XCLocalSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
+		87ED071D30E5AEB5007002EB /* DesignSystem */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = DesignSystem;
+		};
 		B57FAD5E30E454E8001BC108 /* Core */ = {
 			isa = XCSwiftPackageProductDependency;
 			productName = Core;

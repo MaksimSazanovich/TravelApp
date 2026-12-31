@@ -9,27 +9,24 @@ import SwiftUI
 
 struct DesignSystemPreview: View{
     private let colors: [(name: String, color: Color)] = [
-        ("Screen Background", DSColors.screenBackground),
-        ("Card Background", DSColors.cardBackground),
-        ("Control Background", DSColors.controlBackground),
-        ("Border", DSColors.border),
-
-        ("Primary Text", DSColors.primaryText),
-        ("Secondary Text", DSColors.secondaryText),
-        ("Inverse Text", DSColors.inverseText),
-        ("Gallery Background", DSColors.galleryBackground),
-
-        ("Active", DSColors.active),
-        ("Primary Button", DSColors.primaryButton),
-        ("Selected Background", DSColors.selectedBackground),
-        ("Food Background", DSColors.foodBackground),
-        ("Error", DSColors.error),
-
-        ("Food", DSColors.food),
-        ("Transport", DSColors.transport),
-        ("Activities", DSColors.activities),
-        ("Shopping", DSColors.shopping),
-        ("Other Expenses", DSColors.otherExpenses)
+        ("Screen Background", .screenBackground),
+        ("Card Background", .cardBackground),
+        ("Secondary Background", .secondaryBackground),
+        ("Primary Text", .primaryText),
+        ("Secondary Text", .secondaryText),
+        ("Primary Action", .primaryActionBackground),
+        ("On Primary Action", .onPrimaryAction),
+        ("Selection", .selectionBackground),
+        ("Divider", .divider),
+        ("Error", .errorForeground),
+        ("Interactive", .interactiveForeground),
+        ("Activity Category", .activityCategoryAccent),
+        ("Food Category Accent", .foodCategoryAccent),
+        ("Food Category Background", .foodCategoryBackground),
+        ("Shopping Category", .shoppingCategoryAccent),
+        ("Transport Category", .transportCategoryAccent),
+        ("Other Category", .otherCategoryAccent),
+        ("Gallery Background", .galleryBackground),
     ]
     
     private let spacings: [CGFloat] = [
@@ -82,7 +79,7 @@ struct DesignSystemPreview: View{
                             .frame(height: 60)
                             .overlay {
                                 RoundedRectangle( cornerRadius: DSCornerRadius.radius12)
-                                    .strokeBorder( DSColors.border, lineWidth: 1)
+                                    .strokeBorder( Color.divider, lineWidth: 1)
                             }
                         Text(item.name)
                             .dsTypography(.caption)
@@ -102,7 +99,7 @@ struct DesignSystemPreview: View{
                 VStack(alignment: .leading, spacing: DSSpacing.space4) {
                     Text(style.rawValue.capitalized)
                         .dsTypography(.caption)
-                        .foregroundStyle( DSColors.secondaryText)
+                        .foregroundStyle( Color.secondaryText)
 
                     Text(sampleText(for: style))
                         .dsTypography(style)
@@ -124,7 +121,7 @@ struct DesignSystemPreview: View{
                         .dsTypography(.detail)
                     Spacer(minLength: DSSpacing.space8)
                     RoundedRectangle( cornerRadius: DSCornerRadius.radius4)
-                        .fill(DSColors.active)
+                        .fill(Color.primaryActionBackground)
                         .frame(width: spacing * 3, height: 16)
                 }
             }
@@ -148,11 +145,11 @@ struct DesignSystemPreview: View{
                         RoundedRectangle(
                             cornerRadius: cornerRadius
                         )
-                        .fill(DSColors.selectedBackground)
+                        .fill(Color.selectionBackground)
                         .frame(height: 70)
                         .overlay {
                             RoundedRectangle( cornerRadius: cornerRadius)
-                                .strokeBorder( DSColors.active, lineWidth: 1)
+                                .strokeBorder( Color.primaryActionBackground, lineWidth: 1)
                         }
 
                         Text("\(Int(cornerRadius)) pt")

@@ -6,28 +6,61 @@
 //
 import SwiftUI
 
-public enum DSColors{
-    public static let screenBackground = Color("TripCanvas", bundle: .module)
-    public static let cardBackground = Color("TripPaper", bundle: .module)
-    public static let controlBackground = Color("TripFog", bundle: .module)
-    public static let border = Color("TripLine", bundle: .module)
-    
-    public static let primaryText = Color("TripInk", bundle: .module)
-    public static let secondaryText = Color("TripMuted", bundle: .module)
-    public static let inverseText = Color("TripWhite", bundle: .module)
-    public static let galleryBackground = Color("TripBlack", bundle: .module)
-    
-    public static let active = Color("TripGreen", bundle: .module)
-    public static let primaryButton = Color("TripPine", bundle: .module)
-    public static let selectedBackground = Color("TripMint", bundle: .module)
-    public static let foodBackground = Color("TripPeach", bundle: .module)
-    public static let error = Color("TripRed", bundle: .module)
-    
-    public static let food = Color("TripOrange", bundle: .module)
-    public static let transport = Color("TripBlue", bundle: .module)
-    public static let activities = Color("TripGold", bundle: .module)
-    public static let shopping = Color("TripSage", bundle: .module)
-    public static let otherExpenses = Color("TripLilac", bundle: .module)
+public extension Color {
+    static var screenBackground: Color {
+        Color(.screenBackground)
+    }
+    static var cardBackground: Color {
+        Color(.cardBackground)
+    }
+    static var activityCategoryAccent: Color {
+        Color(.activityCategoryAccent)
+    }
+    static var divider: Color {
+        Color(.divider)
+    }
+    static var errorForeground: Color {
+        Color(.errorForeground)
+    }
+    static var foodCategoryAccent: Color {
+        Color(.foodCategoryAccent)
+    }
+    static var foodCategoryBackground: Color {
+        Color(.foodCategoryBackground)
+    }
+    static var galleryBackground: Color {
+        Color(.galleryBackground)
+    }
+    static var interactiveForeground: Color {
+        Color(.interactiveForeground)
+    }
+    static var onPrimaryAction: Color {
+        Color(.onPrimaryAction)
+    }
+    static var otherCategoryAccent: Color {
+        Color(.otherCategoryAccent)
+    }
+    static var primaryActionBackground: Color {
+        Color(.primaryActionBackground)
+    }
+    static var primaryText: Color {
+        Color(.primaryText)
+    }
+    static var secondaryBackground: Color {
+        Color(.secondaryBackground)
+    }
+    static var secondaryText: Color {
+        Color(.secondaryText)
+    }
+    static var selectionBackground: Color {
+        Color(.selectionBackground)
+    }
+    static var shoppingCategoryAccent: Color {
+        Color(.shoppingCategoryAccent)
+    }
+    static var transportCategoryAccent: Color {
+        Color(.transportCategoryAccent)
+    }
 }
 
 
